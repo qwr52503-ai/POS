@@ -1,0 +1,319 @@
+/* ============================================================
+   PALETA DE COLORES - FAMILIA DE AZUL (Diseño Institucional POS)
+   ============================================================ */
+:root {
+    --azul-marino: #0b2545;           /* Azul muy oscuro para el menú lateral */
+    --azul-principal: #134074;        /* Azul institucional primario */
+    --azul-intermedio: #1d4e89;       /* Azul intermedio para tarjetas y barras */
+    --azul-boton: #1b6ca8;            /* Azul para botones principales y encabezados */
+    --azul-activo: #2a6f97;           /* Azul para estados activos y selecciones */
+    --azul-hover: #468faf;            /* Azul claro para efectos hover */
+    --azul-borde: #89c2d9;            /* Azul pastel para líneas y bordes sutiles */
+    --azul-fondo-suave: #eef4f8;      /* Fondo de pantalla general azulado */
+    --azul-fondo-panel: #f4f8fb;      /* Fondo para paneles de filtros y tarjetas */
+    --texto-blanco: #ffffff;
+    --texto-principal: #1c2d37;
+    --sombra-azulada: rgba(19, 64, 116, 0.12);
+}
+
+body {
+    background-color: var(--azul-fondo-suave);
+    color: var(--texto-principal);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================================================
+   CLASES EN ESPAÑOL Y ESTILOS GLOBALES
+   ============================================================ */
+
+/* Formulario de Login */
+.login {
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-activo));
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px var(--sombra-azulada);
+    padding: 2.5rem 1.5rem;
+    color: var(--texto-blanco);
+}
+
+.titulo {
+    color: var(--texto-blanco);
+    text-align: center;
+    font-weight: 700;
+}
+
+.subtitulos {
+    color: var(--texto-blanco);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.valido { color: #52b788; }
+.invalido { color: #f28482; }
+.error { color: #e63946; font-size: 13px; }
+
+/* Utilidades en español */
+.elemento-oculto {
+    display: none !important;
+}
+
+/* Menú lateral de navegación */
+.sidebar-responsive {
+    background: linear-gradient(180deg, var(--azul-marino) 0%, var(--azul-principal) 100%) !important;
+    box-shadow: 2px 0 10px var(--sombra-azulada);
+    border: none !important;
+    width: 100% !important;
+    height: 56px;
+    overflow: hidden;
+}
+
+.sidebar-responsive.show, 
+.sidebar-responsive:has(.collapse.show) {
+    height: auto;
+}
+
+@media (min-width: 900px) {
+    .sidebar-responsive {
+        width: 220px !important;
+        height: 100vh !important;
+        position: sticky;
+        top: 0;
+        overflow-y: auto;
+    }
+}
+
+.sidebar-responsive .navbar-brand {
+    color: var(--texto-blanco) !important;
+    font-weight: 700;
+    font-size: 1.25rem;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-responsive .nav-link {
+    color: rgba(255, 255, 255, 0.88) !important;
+    font-weight: 500;
+    padding: 0.65rem 1rem;
+    margin: 0.2rem 0.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar-responsive .nav-link:hover {
+    color: var(--texto-blanco) !important;
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateX(4px);
+}
+
+/* Botones principales y secundarios en familia azul */
+.btn-primary {
+    background-color: var(--azul-boton) !important;
+    border-color: var(--azul-boton) !important;
+    color: var(--texto-blanco) !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--azul-principal) !important;
+    border-color: var(--azul-principal) !important;
+    box-shadow: 0 4px 10px rgba(19, 64, 116, 0.3) !important;
+}
+
+.btn-secondary {
+    background-color: var(--azul-hover) !important;
+    border-color: var(--azul-hover) !important;
+    color: var(--texto-blanco) !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--azul-activo) !important;
+    border-color: var(--azul-activo) !important;
+}
+
+/* Paneles, Contenedores de Filtros y Tarjetas */
+.bg-light {
+    background-color: var(--azul-fondo-panel) !important;
+    border: 1px solid var(--azul-borde);
+}
+
+.card {
+    border: 1px solid var(--azul-borde);
+    box-shadow: 0 4px 12px var(--sombra-azulada);
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(19, 64, 116, 0.18);
+}
+
+.card-header {
+    background-color: var(--azul-fondo-panel);
+    border-bottom: 1px solid var(--azul-borde);
+    font-weight: 600;
+    color: var(--azul-principal);
+}
+
+/* Encabezados de Tablas y estilos DataTable */
+.table thead th {
+    background-color: var(--azul-principal) !important;
+    color: var(--texto-blanco) !important;
+    font-weight: 600;
+    border: none;
+    vertical-align: middle;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(238, 244, 248, 0.6);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(137, 194, 217, 0.22) !important;
+}
+
+/* Paginación de DataTables en azul */
+.page-item.active .page-link {
+    background-color: var(--azul-principal) !important;
+    border-color: var(--azul-principal) !important;
+    color: var(--texto-blanco) !important;
+}
+
+.page-link {
+    color: var(--azul-principal) !important;
+}
+
+.page-link:hover {
+    color: var(--azul-activo) !important;
+}
+
+/* Enfoque en Inputs y Selects */
+.form-control:focus, .form-select:focus {
+    border-color: var(--azul-hover) !important;
+    box-shadow: 0 0 0 0.25rem rgba(70, 143, 175, 0.25) !important;
+}
+
+/* ============================================================
+   ESTILOS PARA EL TICKET DE VENTA (Plantilla e Impresión)
+   ============================================================ */
+.ticket-container {
+    max-width: 320px;
+    margin: 0 auto;
+    font-family: monospace;
+    background: #fff;
+    border: 1px dashed #333;
+    text-align: left;
+    padding: 1rem;
+    color: #000;
+}
+
+.ticket-header {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.ticket-linea {
+    border: none;
+    border-top: 1px dashed #333;
+    margin: 5px 0;
+}
+
+.ticket-tabla {
+    width: 100%;
+    font-size: 12px;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+}
+
+.ticket-tabla thead tr {
+    border-bottom: 1px dashed #333;
+}
+
+.ticket-precio, .ticket-subtotal {
+    text-align: right;
+}
+
+.ticket-total-seccion {
+    font-size: 13px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ticket-pie {
+    text-align: center;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* Reglas de impresión: Solo imprimir el ticket, no el resto de la pantalla ni el fondo del modal */
+@media print {
+    @page {
+        size: 80mm auto;
+        margin: 0;
+    }
+    html, body {
+        background: #fff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    body > *:not(.swal2-container):not(.ticket-container) {
+        display: none !important;
+    }
+
+    .swal2-container {
+        position: static !important;
+        display: block !important;
+        background: transparent !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .swal2-popup {
+        position: static !important;
+        display: block !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    .swal2-html-container {
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: visible !important;
+    }
+
+    .swal2-actions,
+    .swal2-title,
+    .swal2-close,
+    .swal2-header,
+    .swal2-footer,
+    .swal2-icon {
+        display: none !important;
+    }
+
+    .ticket-container {
+        display: block !important;
+        width: 76mm !important;
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        border: none !important;
+        padding: 2mm !important;
+        box-shadow: none !important;
+        font-family: monospace !important;
+        color: #000 !important;
+    }
+
+    .ticket-container * {
+        visibility: visible !important;
+    }
+}
